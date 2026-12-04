@@ -13,6 +13,8 @@ limbus-download.voidfissure.de = saas.sin.fan
 *.limbuscompanycdn.org = {{{cloudflare_ip}}}
 
 [Rule]
+DOMAIN,securetoken.googleapis.com,DIRECT
+DOMAIN,firebaselogging-pa.googleapis.com,DIRECT
 DOMAIN,limbus-download.voidfissure.de,DIRECT
 DOMAIN-SUFFIX,limbuscompanyapi.com,DIRECT
 DOMAIN-SUFFIX,limbuscompanycdn.org,DIRECT
