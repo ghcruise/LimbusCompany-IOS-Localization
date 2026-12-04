@@ -46,8 +46,12 @@
 
 ---
 ### 代理软件配置
+根据节点和软件情况 <font color=red>**任选其一**</font> 进行安装  
 
-#### （有节点/有国际互联网连接）根据使用的软件，通过下方链接一键导入
+<details>
+<summary>有节点/有国际互联网连接</summary>  
+  
+#### 根据使用的软件，通过下方链接一键导入
 - [Shadowrocket 模块](https://proxy-module.voidfissure.de/shadowrocket)  
 
 - [Stash 覆写](https://proxy-module.voidfissure.de/stash)
@@ -60,8 +64,15 @@
 
 - [Loon 插件](https://proxy-module.voidfissure.de/loon)
 
+- [Nextin 重写规则](https://proxy-module.voidfissure.de/nextin)
+
+</details>
+   
+<details>
+<summary>Script-hub安装方式</summary>
 
 #### 如果你安装了 [Script-Hub 模块](https://github.com/Script-Hub-Org/Script-Hub/wiki/%E5%AE%89%E8%A3%85)，则可以点击下方链接一键导入  
+
 - [Shadowrocket 模块](https://api.boxjs.app/shadowrocket/install?module=http%3A%2F%2Fscript.hub%2Ffile%2F_start_%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fghcruise%2FLimbusCompany-IOS-Localization%2Frefs%2Fheads%2Fmain%2FLimbusCompanyIOSLocalization.module%2F_end_%2FLimbusCompanyIOSLocalization.sgmodule%3Ftype%3Dsurge-module%26target%3Dshadowrocket-module%26del%3Dtrue%26jqEnabled%3Dtrue)  
   
 - [Stash 覆写](https://api.boxjs.app/stash/install-override?url=http%3A%2F%2Fscript.hub%2Ffile%2F_start_%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fghcruise%2FLimbusCompany-IOS-Localization%2Frefs%2Fheads%2Fmain%2FLimbusCompanyIOSLocalization.module%2F_end_%2FLimbusCompanyIOSLocalization.stoverride%3Ftype%3Dsurge-module%26target%3Dstash-stoverride%26del%3Dtrue%26jqEnabled%3Dtrue)  
@@ -69,11 +80,18 @@
 - [Surge 模块](https://api.boxjs.app/surge/install-module?url=http%3A%2F%2Fscript.hub%2Ffile%2F_start_%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fghcruise%2FLimbusCompany-IOS-Localization%2Frefs%2Fheads%2Fmain%2FLimbusCompanyIOSLocalization.module%2F_end_%2FLimbusCompanyIOSLocalization.sgmodule%3Ftype%3Dsurge-module%26target%3Dsurge-module%26del%3Dtrue%26jqEnabled%3Dtrue&name=)  
 
 - [Loon 插件](https://www.nsloon.com/openloon/import?plugin=http%3A%2F%2Fscript.hub%2Ffile%2F_start_%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fghcruise%2FLimbusCompany-IOS-Localization%2Frefs%2Fheads%2Fmain%2FLimbusCompanyIOSLocalization.module%2F_end_%2FLimbusCompanyIOSLocalization.plugin%3Ftype%3Dsurge-module%26target%3Dloon-plugin%26del%3Dtrue%26jqEnabled%3Dtrue)   
-    
-#### （中国大陆地区无节点）可以通过该链接导入模块，仅支持Shadowrocket，不会及时维护
+</details>
+   
+
+<details>
+<summary>中国大陆地区无节点直连</summary>
+
 不能安装上述的其他模块，否则会失效  
-~~如果你没有节点，你也大概率不会有其他软件~~
-- [Shadowrocket 模块（不保证稳定性）](https://proxy-module.voidfissure.de/shadowrocket-direct) 
+- [Shadowrocket 模块（不保证稳定性）](https://proxy-module.voidfissure.de/shadowrocket-direct)   
+
+- [Nextin 重写规则](https://proxy-module.voidfissure.de/nextin-direct)
+</details>
+
 
 ---
 ### 启动游戏
