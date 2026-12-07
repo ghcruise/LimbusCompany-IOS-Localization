@@ -16,9 +16,11 @@
 本文将介绍一种《边狱公司》（Limbus Company）iOS 的客户端汉化方案。   
 适用于不想使用**Q公司**、**K公司**、**O公司**、**U公司**等加速器产品，且有其他代理工具的人群   
 
+
 ## 声明
-- **前提：有其他代理工具（如Shadowrocket、Stash、~~Surge~~等）**
-  - 如果您所在的地区有通畅的国际互联网连接，可以使用 Shadowrocket ，无需节点  
+- **前提：有代理工具（如Shadowrocket、Stash、~~Surge~~等）**
+  - 如果您所在的地区有通畅的国际互联网连接，可以使用 Shadowrocket(付费) / Nextin(免费) ，无需节点  
+  - 墙内无节点用户请直接查看[无节点直连方案](#无节点直连方案)
 - 汉化资源来自 [LocalizeLimbusCompany](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany)，遵循 [**CC BY-NC-SA 4.0 协议**](https://creativecommons.org/licenses/by-nc-sa/4.0/)   
 - 包含彩色渐变战斗气泡
 - 关键词彩色高亮
@@ -30,7 +32,6 @@
 ## 原理简介
 核心原理是通过 **中间人（Man-in-the-Middle）代理** 拦截游戏 API 返回的数据，并在返回客户端之前进行资源替换，从而实现翻译效果。  
 
-[详细原理（施工中）]()
 ## 使用方法 
 ###  ！！必需！！ MitM配置 - CA证书安装 —— 以 Shadowrocket 为例
 1. 打开Shadowrocket，进入`配置`页面，点击当前使用的规则最右侧的`ⓘ`进入`conf页面`
@@ -46,7 +47,7 @@
 
 ---
 ### 代理软件配置
-根据节点和软件情况 <font color=red>**任选其一**</font> 进行安装  
+根据节点和软件情况 **任选其一** 进行安装  
 
 <details>
 <summary>有节点/有国际互联网连接</summary>  
@@ -82,14 +83,17 @@
 - [Loon 插件](https://www.nsloon.com/openloon/import?plugin=http%3A%2F%2Fscript.hub%2Ffile%2F_start_%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fghcruise%2FLimbusCompany-IOS-Localization%2Frefs%2Fheads%2Fmain%2FLimbusCompanyIOSLocalization.module%2F_end_%2FLimbusCompanyIOSLocalization.plugin%3Ftype%3Dsurge-module%26target%3Dloon-plugin%26del%3Dtrue%26jqEnabled%3Dtrue)   
 </details>
    
-
+#### 无节点直连方案
 <details>
 <summary>中国大陆地区无节点直连</summary>
 
-不能安装上述的其他模块，否则会失效  
-- [Shadowrocket 模块（不保证稳定性）](https://proxy-module.voidfissure.de/shadowrocket-direct)   
 
-- [Nextin 重写规则](https://proxy-module.voidfissure.de/nextin-direct)
+不能安装上述的其他模块，否则会失效  
+首先完成[证书安装](#必需-mitm配置---ca证书安装--以-shadowrocket-为例)，然后根据使用的软件点击下方链接一件导入
+
+- (付费软件，功能更多)[Shadowrocket 模块](https://proxy-module.voidfissure.de/shadowrocket-direct)   
+
+- ([App Store](https://apps.apple.com/us/app/nextin/id6754002454)免费软件)[Nextin 重写规则](https://proxy-module.voidfissure.de/nextin-direct)
 </details>
 
 
